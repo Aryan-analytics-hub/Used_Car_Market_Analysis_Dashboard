@@ -6,7 +6,7 @@ This project presents an interactive dashboard built using Microsoft Excel to an
 
 The dashboard enables users to explore the dataset dynamically using filters and gain meaningful insights into the market.
 
----
+
 
 ##  Objectives
 
@@ -16,7 +16,7 @@ The dashboard enables users to explore the dataset dynamically using filters and
 * Understand the dominance of transmission types
 * Evaluate first-time car ownership percentage
 
----
+
 
 ##  Key Insights
 
@@ -26,9 +26,8 @@ The dashboard enables users to explore the dataset dynamically using filters and
 * The average price of cars shows an increasing trend over time
 * Petrol cars show relatively stable pricing compared to other fuel types
 
----
 
-## 🛠 Tools & Technologies Used
+## Tools & Technologies Used
 
 * Microsoft Excel
 
@@ -37,20 +36,20 @@ The dashboard enables users to explore the dataset dynamically using filters and
   * Slicers (Filters)
   * Dashboard Design
 
----
 
-## 📁 Dataset
+
+##  Dataset
 
 * Source: Used Car Dataset (mention Kaggle or source if available)
 * Contains information on car price, fuel type, seller type, transmission, and year
 
----
+
 
 ## 📸 Dashboard Preview
 
-(Dashboard)[Dashboard.png]
+![Dashboard](Dashboard.png)
 
----
+
 
 ## How to Use
 
@@ -59,7 +58,7 @@ The dashboard enables users to explore the dataset dynamically using filters and
 3. Use the slicers (filters) to explore different segments
 4. Analyze trends and insights interactively
 
----
+
 
 ## Future Improvements
 
@@ -67,7 +66,7 @@ The dashboard enables users to explore the dataset dynamically using filters and
 * Add predictive analysis using Python (price prediction model)
 * Improve dashboard design and user experience
 
----
+
 
 ## Author
 
