@@ -47,7 +47,7 @@ The dashboard enables users to explore the dataset dynamically using filters and
 
 ## 📸 Dashboard Preview
 
-![Dashboard](Dashboard.png)
+![Dashboard](Used_Car_Maket_Analysis_Dashboard/screenshot/Dashboard.png)
 
 
 
