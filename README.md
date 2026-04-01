@@ -48,7 +48,7 @@ The dashboard enables users to explore the dataset dynamically using filters and
 
 ## 📸 Dashboard Preview
 
-(Dashboard)[dashboard.png]
+(Dashboard)[Dashboard.png]
 
 ---
 
